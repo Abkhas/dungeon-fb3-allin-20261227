@@ -1,6 +1,6 @@
 [
-  { "name": "1-title.jpg", "query": "?seed=37" },
-  { "name": "2-chamber.jpg", "query": "?seed=37" },
+  { "name": "1-cover.jpg", "query": "?seed=37" },
+  { "name": "2-fork.jpg", "query": "?seed=37" },
   { "name": "3-toll.jpg", "query": "?seed=37" },
   { "name": "4-warden.jpg", "query": "?seed=37" }
 ]

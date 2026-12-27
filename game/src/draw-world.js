@@ -218,19 +218,19 @@ function drawMonster(ctx, m, state) {
     ctx.save();
     ctx.translate(x, y);
     ctx.rotate(m.facing);
-    const g = ctx.createRadialGradient(0, 0, 2, 0, 0, m.reach + 20);
+    const g = ctx.createRadialGradient(0, 0, 2, 0, 0, m.reach + 12);
     g.addColorStop(0, 'rgba(232,60,40,0)');
-    g.addColorStop(1, `rgba(232,80,50,${0.18 + prog * 0.34})`);
+    g.addColorStop(1, `rgba(232,80,50,${0.08 + prog * 0.16})`);
     ctx.fillStyle = g;
     ctx.beginPath();
     ctx.moveTo(0, 0);
-    ctx.arc(0, 0, m.reach + 20, -0.55, 0.55);
+    ctx.arc(0, 0, m.reach + 12, -0.38, 0.38);
     ctx.closePath();
     ctx.fill();
-    ctx.strokeStyle = `rgba(255,120,80,${0.3 + prog * 0.5})`;
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = `rgba(255,140,96,${0.22 + prog * 0.34})`;
+    ctx.lineWidth = 1.6;
     ctx.beginPath();
-    ctx.arc(0, 0, m.reach + 20, -0.55, 0.55);
+    ctx.arc(0, 0, m.reach + 12, -0.38, 0.38);
     ctx.stroke();
     ctx.restore();
   }
