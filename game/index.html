@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BELLWARDEN — ring, and pay the years</title>
+<meta name="description" content="Bellwarden: a dungeon crawler where every toll of the hand bell freezes the dead for three seconds and ages you one year.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c5 0 7 6 7 12v7l3 3H6l3-3v-7c0-6 2-12 7-12z' fill='%23b08a4a'/%3E%3Ccircle cx='16' cy='27' r='2.6' fill='%234e8f7d'/%3E%3C/svg%3E">
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0a08; }
+  canvas { position: fixed; display: block; touch-action: none; }
+  #scene { left: -20000px; top: 0; }
+  #post { z-index: 1; }
+  #hud { z-index: 2; pointer-events: none; }
+  body.fallback #post { visibility: hidden; }
+  body.fallback #scene { left: 0; top: 0; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<canvas id="post" aria-label="Bellwarden: a dungeon crawler. Ring the hand bell to freeze monsters for three seconds, and lose a year of your life each time."></canvas>
+<canvas id="hud" aria-hidden="true"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
